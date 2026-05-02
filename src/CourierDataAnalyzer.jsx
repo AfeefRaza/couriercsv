@@ -1,10 +1,10 @@
 import { useState, useRef, useCallback } from "react";
 
-const TARGET_STATUSES = [
-  "Parcel in Transit to Destination",
-  "Parcel Received at Destination",
-  "Out for Delivery",
-];
+// const TARGET_STATUSES = [
+//   "Parcel in Transit to Destination",
+//   "Parcel Received at Destination",
+//   "Out for Delivery",
+// ];
 
 function parseCSV(text) {
   const lines = text.split(/\r?\n/).filter((l) => l.trim());
